@@ -112,7 +112,7 @@
     "isomorphic-fetch": "^2.2.1",
     "isomorphic-style-loader": "^1.1.0",
     "just-wait": "^1.0.11",
-    "lodash": "^4.17.4",
+    "lodash": "^4.18.1",
     "minimist": "^1.2.0",
     "postcss-cssnext": "^2.9.0",
     "postcss-focus": "^1.0.0",
