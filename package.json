@@ -105,7 +105,7 @@
     "history": "4.6.0",
     "html-webpack-harddisk-plugin": "^0.1.0",
     "htmlescape": "^1.1.1",
-    "immutable": "^3.8.1",
+    "immutable": "^4.3.9",
     "intl": "^1.2.5",
     "invariant": "^2.2.2",
     "ip": "^1.1.5",
